@@ -1,10 +1,8 @@
-<img src="assets/portfolio-header.svg" width="880" alt="차윤환 포트폴리오: 그래프 알고리즘 연구, 로봇 비전, 시스템 구현">
-
 # 차윤환 | 그래프 알고리즘 연구 · 머신비전 · 시스템 구현
 
 국립공주대학교 스마트정보기술공학과에서 피난 경로를 분석하는 알고리즘을 연구했습니다. 캡스톤에서는 이동로봇 통합 관제와 객체 검출을 맡았고, 창업동아리에서는 시제품 운전 시험에서 발견한 문제를 설계 변경으로 연결했습니다.
 
-[연월별 로드맵](./career.md#roadmap) · [피난 알고리즘](./career.md#evacuation-research) · [로봇 비전 실험](https://github.com/yhcha6177/capstone-robot-vision#readme) · [창업·안전 비전](./career.md#product-projects)
+[![연월별 로드맵](https://img.shields.io/static/v1?label=&message=%EC%97%B0%EC%9B%94%EB%B3%84%20%EB%A1%9C%EB%93%9C%EB%A7%B5%20%E2%86%92&color=245CCD&style=for-the-badge)](https://github.com/yhcha6177/yhcha6177/blob/main/career.md#roadmap) [![피난 알고리즘](https://img.shields.io/static/v1?label=&message=%ED%94%BC%EB%82%9C%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%E2%86%92&color=31516F&style=for-the-badge)](https://github.com/yhcha6177/yhcha6177/blob/main/career.md#evacuation-research) [![로봇 비전 실험](https://img.shields.io/static/v1?label=&message=%EB%A1%9C%EB%B4%87%20%EB%B9%84%EC%A0%84%20%EC%8B%A4%ED%97%98%20%E2%86%92&color=22635A&style=for-the-badge)](https://github.com/yhcha6177/capstone-robot-vision#readme) [![창업·안전 비전](https://img.shields.io/static/v1?label=&message=%EC%B0%BD%EC%97%85%C2%B7%EC%95%88%EC%A0%84%20%EB%B9%84%EC%A0%84%20%E2%86%92&color=5A476F&style=for-the-badge)](https://github.com/yhcha6177/yhcha6177/blob/main/career.md#product-projects)
 
 ## 소속과 역할
 
@@ -13,7 +11,6 @@
 | 전공 | [국립공주대학교 천안공과대학 스마트정보기술공학과](https://ice.kongju.ac.kr/ZD0260/2982/subview.do) | 캡스톤Ⅰ·Ⅱ 팀장, 플랫폼과 통합 관제 개발 |
 | 연구 | [국립공주대학교 에너지정보처리연구실](https://eil-knu.github.io/about.html) | 학부연구생, 건물 피난 경로 모델링과 병목 평가 |
 | 창업 | KNU 창업동아리 Fresco | 팀장·개발 2팀 총괄, 스마트 분리수거 시제품 시험과 개선 |
-| 대외 협업 | DSC 공유대학·KT 기업 연계 챌린지 | 팀장, 헬멧 미착용 영상 감지와 경고장치 연동 검토 |
 
 ## 대표 작업
 
