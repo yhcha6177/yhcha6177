@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 192" role="img" aria-labelledby="title desc">
+<title id="title">Engineering Portfolio</title><desc id="desc">Robotics, vision and simulation. An abstract viewfinder and connected graph.</desc>
+<rect width="880" height="192" rx="22" fill="#101d32"/>
+<path d="M32 161H848" stroke="#3c5272" stroke-width="1"/>
+<path d="M39 161H217" stroke="#81d7d2" stroke-width="3"/>
+<g font-family="Arial, sans-serif" fill="#f5f8ff">
+<text x="40" y="60" font-size="15" letter-spacing="3" fill="#9ae2dd">ENGINEERING PORTFOLIO</text>
+<text x="38" y="111" font-size="39" font-weight="700">Robotics, vision &amp; simulation</text>
+</g>
+<g fill="none" stroke-width="2">
+<path d="M664 43h-18v18m159-18h18v18m-159 86h-18v-18m159 18h18v-18" stroke="#7894bd"/>
+<path d="M671 117l39-44 38 37 46-48m-84 11 73 53 11-64m-46 48 35 16" stroke="#81d7d2"/>
+</g>
+<g fill="#edf5ff"><circle cx="671" cy="117" r="4"/><circle cx="710" cy="73" r="5"/><circle cx="748" cy="110" r="5"/><circle cx="794" cy="62" r="4"/><circle cx="783" cy="126" r="4"/></g>
+</svg>

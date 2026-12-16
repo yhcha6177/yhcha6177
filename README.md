@@ -1,21 +1,36 @@
-# 차윤환
+<img src="assets/portfolio-header.svg" width="880" alt="Portfolio cover: Robotics, vision and simulation">
 
-로봇 비전 · 스마트제조 소프트웨어
+# 차윤환 | 로봇 비전 · 산업 소프트웨어
 
-공주대학교 스마트정보기술공학과에서 로봇이 물체를 놓치는 상황과, 대피 인원이 같은 통로에 몰리는 이유를 연구했습니다.
+캡스톤에서는 이동로봇 카메라가 어떤 조건에서 물체를 놓치는지 비교했습니다. 학부연구에서는 여러 피난 경로가 한 통로에 겹치는 지점을 찾아 건물의 병목을 분석했습니다.
 
-[![캡스톤 실험](https://img.shields.io/badge/%EC%BA%A1%EC%8A%A4%ED%86%A4_%EC%8B%A4%ED%97%98-1454B4?style=for-the-badge)](https://github.com/yhcha6177/capstone-robot-vision#readme) [![피난 연구](https://img.shields.io/badge/%ED%94%BC%EB%82%9C_%EC%97%B0%EA%B5%AC-305987?style=for-the-badge)](https://github.com/yhcha6177/yhcha6177/blob/main/career.md#evacuation-research) [![전체 이력](https://img.shields.io/badge/%EC%A0%84%EC%B2%B4_%EC%9D%B4%EB%A0%A5-405367?style=for-the-badge)](https://github.com/yhcha6177/yhcha6177/blob/main/career.md#활동-이력)
+[연월별 로드맵](./career.md#roadmap) · [로봇 비전 실험](https://github.com/yhcha6177/capstone-robot-vision#readme) · [피난 연구](./career.md#evacuation-research)
 
-## 대표 프로젝트
+## 대표 작업
 
-### [로봇 협력 수색 시스템](https://github.com/yhcha6177/capstone-robot-vision#readme)
+### 01 / 이동로봇 객체 검출과 통합 관제
 
-캡스톤디자인Ⅱ에서 3인 프로젝트를 이끌며 이동로봇과 통합관제 화면을 개발했습니다. 거리와 밝기에 따라 검출이 얼마나 유지되는지 비교했고, 자체 모델이 최종 시험에서 기존 모델을 넘지 못한 결과도 함께 기록했습니다.
+3인 캡스톤Ⅱ 팀을 이끌며 시스템 설계, 메인 이동로봇, 통합 관제 화면 개발을 맡았습니다. 촬영 거리와 실내외 환경에 따라 검출이 얼마나 유지되는지 비교하고, 별도 데이터로 모델 성능도 다시 확인했습니다.
 
-2026 천안공과대학 창의융합경진대회 최우수상
+**별도 VOC2007 시험:** 자체 모델 v1.0의 mAP50–95는 0.4830으로 v0.1의 0.5493보다 낮았습니다. 학습 데이터와 모델 구조를 함께 바꿨기 때문에 어느 변경이 차이를 만들었는지는 분리할 수 없었습니다.
 
-### [건물 피난 경로 병목 분석](https://github.com/yhcha6177/yhcha6177/blob/main/career.md#evacuation-research)
+[실험 조건과 모델별 비교표 →](https://github.com/yhcha6177/capstone-robot-vision#readme)  
+2026 천안공과대학 창의융합경진대회 최우수상 · 팀 수상
 
-건물 내부를 그래프로 표현해 여러 피난 경로가 같은 복도나 계단에 겹치는 지점을 찾았습니다. 병목을 줄이기 위해 경로와 출구 배치 대안을 비교했습니다.
+### 02 / 건물 피난 경로 병목 분석
 
-2026 한국화재소방학회 구두발표 · 우수논문발표상
+건물 내부를 그래프로 만들고, 여러 출발점에서 출구까지 구한 경로가 어느 복도와 계단에 겹치는지 비교했습니다. 경로 변경과 출구 배치 대안을 시뮬레이션했습니다. 실제 대피 시간을 측정한 실험은 아닙니다.
+
+[연구 개요 →](./career.md#evacuation-research) · [2026 춘계학술대회 논문집 서지 →](https://ebook-product.kyobobook.co.kr/dig/epd/scholardetail/product?cmdtcode=4010072010353)  
+2026 한국화재소방학회 춘계 구두 발표 · 10월 우수논문발표상
+
+## 연월별 활동 로드맵
+
+- **2026.03–06** · 캡스톤Ⅰ에서 센서 장착 구조와 프레임 설계, 시험 비행 영상 취득 확인
+- **2026.04** · 한국화재소방학회 춘계학술대회에서 피난 경로 연구 구두 발표
+- **2026.09–12** · 캡스톤Ⅱ에서 이동로봇 통합 관제와 검출 실험
+- **2025.08–2026.08** · 출구까지의 경로를 계산하고 피난 병목 개선안 비교
+- **2025.05** · Fresco 시제품 장시간 시험 후 이송부를 컨베이어 방식으로 변경
+- **2024.11** · DSC·KT 오픈데이터 스타트업챌린지 최우수상(팀), 김 이물질 검출 모델 학습
+
+[2026년](./career.md#2026년) · [2025년](./career.md#2025년) · [2024년](./career.md#2024년) · [전체 활동 보기 →](./career.md#roadmap)
